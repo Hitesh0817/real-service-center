@@ -1,5 +1,5 @@
 import mongoose, { Schema, type Model } from "mongoose";
-import type { ReviewStatus } from "../../src/types";
+import type { ReviewStatus } from "../../src/types.js";
 
 export const REVIEW_STATUSES: ReviewStatus[] = [
   "PENDING_APPROVAL",
