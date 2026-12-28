@@ -4,9 +4,9 @@ import {
   connectToDatabase,
   disconnectFromDatabase,
   verifyDatabaseConnection,
-} from "../db/mongoose";
-import { EnquiryModel } from "../models/Enquiry";
-import { ReviewModel } from "../models/Review";
+} from "../db/mongoose.js";
+import { EnquiryModel } from "../models/Enquiry.js";
+import { ReviewModel } from "../models/Review.js";
 
 dotenv.config();
 
