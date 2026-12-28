@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <!-- Royal Navy for the shower ring and text -->
+    <linearGradient id="rsNavyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0e2a6d"/>
+      <stop offset="100%" stop-color="#0b245e"/>
+    </linearGradient>
+
+    <!-- Sky Cyan for the shower streams and CENTER text -->
+    <linearGradient id="rsSprayGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4aa3e8"/>
+      <stop offset="100%" stop-color="#2d8fd8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Shower Emblem Group -->
+  <g id="shower-emblem" transform="translate(250, 160)">
+    <!-- Outer Circular Dynamic Loop / Ring -->
+    <!-- Curved pipe from top-left joining into circular ring -->
+    <path d="M -12,-110 
+             C 18,-112 48,-98 56,-72 
+             C 50,-69 42,-67 36,-71
+             C 30,-90 12,-98 -10,-97
+             C -55,-95 -88,-68 -98,-28
+             C -102,-3 -98,32 -82,62
+             C -58,102 -15,128 35,126
+             C 80,124 120,95 136,52
+             C 146,24 144,-10 130,-40
+             C 122,-58 108,-72 92,-82
+             C 96,-74 97,-64 94,-56
+             C 106,-46 116,-32 122,-14
+             C 134,22 124,68 96,98
+             C 62,135 5,142 -42,124
+             C -92,104 -124,62 -122,8
+             C -120,-48 -82,-98 -12,-110 Z" 
+          fill="url(#rsNavyGrad)"/>
+
+    <!-- Tapered Inner Crescent Accent along bottom-left -->
+    <path d="M -102,12 
+             C -104,45 -88,78 -58,98 
+             C -28,118 10,122 45,112 
+             C 30,116 -5,112 -38,96 
+             C -72,78 -88,48 -86,18 Z" 
+          fill="#0e2a6d" opacity="0.85"/>
+
+    <!-- Tilted Shower Head Disc (-21 degrees tilt) -->
+    <g transform="translate(-8, -48) rotate(-21)">
+      <!-- Outer metallic navy rim & back shell -->
+      <path d="M -60,-2 C -60,-14 60,-14 60,-2 C 60,6 40,12 0,12 C -40,12 -60,6 -60,-2 Z" fill="#0e2a6d"/>
+      <ellipse cx="0" cy="-2" rx="60" ry="18" fill="#0e2a6d"/>
+      
+      <!-- Inner nozzle faceplate -->
+      <ellipse cx="0" cy="0" rx="54" ry="15" fill="#ffffff" stroke="#0e2a6d" stroke-width="2.5"/>
+      
+      <!-- Precision nozzle perforations in concentric arc rows -->
+      <g fill="#0e2a6d">
+        <!-- Middle row -->
+        <circle cx="-38" cy="0" r="2"/>
+        <circle cx="-25" cy="0" r="2.2"/>
+        <circle cx="-12" cy="0" r="2.3"/>
+        <circle cx="0" cy="0" r="2.4"/>
+        <circle cx="12" cy="0" r="2.3"/>
+        <circle cx="25" cy="0" r="2.2"/>
+        <circle cx="38" cy="0" r="2"/>
+
+        <!-- Top row -->
+        <circle cx="-30" cy="-5" r="1.8"/>
+        <circle cx="-16" cy="-6" r="2"/>
+        <circle cx="0" cy="-6.5" r="2.2"/>
+        <circle cx="16" cy="-6" r="2"/>
+        <circle cx="30" cy="-5" r="1.8"/>
+
+        <!-- Bottom row -->
+        <circle cx="-30" cy="5" r="1.8"/>
+        <circle cx="-16" cy="6" r="2"/>
+        <circle cx="0" cy="6.5" r="2.2"/>
+        <circle cx="16" cy="6" r="2"/>
+        <circle cx="30" cy="5" r="1.8"/>
+      </g>
+    </g>
+
+    <!-- Water Stream Lines (Descending from shower plate downwards and rightwards) -->
+    <g stroke="url(#rsSprayGrad)" stroke-width="3.5" stroke-linecap="round" opacity="0.96">
+      <line x1="-50" y1="-28" x2="-28" y2="68" stroke-dasharray="72 8"/>
+      <line x1="-38" y1="-24" x2="-14" y2="82" stroke-dasharray="82 10"/>
+      <line x1="-26" y1="-21" x2="0" y2="92"/>
+      <line x1="-14" y1="-18" x2="14" y2="98"/>
+      <line x1="-2" y1="-17" x2="28" y2="100"/>
+      <line x1="10" y1="-17" x2="42" y2="98"/>
+      <line x1="22" y1="-19" x2="56" y2="92"/>
+      <line x1="34" y1="-22" x2="70" y2="82"/>
+      <line x1="46" y1="-26" x2="82" y2="68"/>
+      <line x1="56" y1="-30" x2="92" y2="52"/>
+    </g>
+  </g>
+
+  <!-- Typography: REAL SERVICE -->
+  <text x="250" y="372" 
+        text-anchor="middle" 
+        font-family="'Plus Jakarta Sans', 'Outfit', 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+        font-size="42" 
+        font-weight="900" 
+        letter-spacing="0.07em" 
+        fill="#0e2a6d">
+    REAL SERVICE
+  </text>
+
+  <!-- Typography: CENTER -->
+  <text x="250" y="415" 
+        text-anchor="middle" 
+        font-family="'Plus Jakarta Sans', 'Outfit', 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+        font-size="24" 
+        font-weight="700" 
+        letter-spacing="0.38em" 
+        fill="#4aa3e8">
+    CENTER
+  </text>
+</svg>

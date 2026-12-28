@@ -1,0 +1,6 @@
+{
+  "name": "Real Service Center",
+  "description": "Specialist supplier and catalogue of authentic TOTO spare parts, Washlet components, valves, cartridges, sensors, hinges, and sanitaryware identification in Gurugram, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

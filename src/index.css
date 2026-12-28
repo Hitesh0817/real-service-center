@@ -1,0 +1,251 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Custom technical scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #020617;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0284c7;
+}
+
+/* 3D Perspective & Depth Layering Utilities */
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.perspective-800 {
+  perspective: 800px;
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.perspective-1500 {
+  perspective: 1500px;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+/* 3D Bevel & Layered Specular Shadows */
+.bevel-3d {
+  box-shadow: 
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.12),
+    inset 0 -1px 0 0 rgba(0, 0, 0, 0.6),
+    0 12px 30px -8px rgba(0, 0, 0, 0.6),
+    0 4px 10px -2px rgba(0, 0, 0, 0.4);
+}
+
+.bevel-3d-light {
+  box-shadow: 
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.95),
+    inset 0 -1px 0 0 rgba(226, 232, 240, 0.8),
+    0 12px 28px -6px rgba(15, 23, 42, 0.08),
+    0 4px 12px -2px rgba(15, 23, 42, 0.04);
+}
+
+.bevel-3d-light-hover {
+  box-shadow: 
+    inset 0 1px 0 0 rgba(255, 255, 255, 1),
+    inset 0 -2px 0 0 rgba(14, 165, 233, 0.3),
+    0 20px 35px -8px rgba(2, 132, 199, 0.15),
+    0 8px 16px -4px rgba(15, 23, 42, 0.06);
+}
+
+.bevel-3d-cyan {
+  box-shadow: 
+    inset 0 1px 1px 0 rgba(186, 230, 253, 0.4),
+    inset 0 -2px 0 0 rgba(3, 105, 161, 0.7),
+    0 14px 32px -4px rgba(2, 132, 199, 0.35);
+}
+
+.bevel-3d-emerald {
+  box-shadow: 
+    inset 0 1px 1px 0 rgba(167, 243, 208, 0.4),
+    inset 0 -2px 0 0 rgba(4, 120, 87, 0.7),
+    0 14px 32px -4px rgba(16, 185, 129, 0.35);
+}
+
+/* Auto-scroll Infinite Conveyor Keyframes (Left to Right & Vice-Versa) */
+@keyframes auto-scroll-ltr {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0%, 0, 0);
+  }
+}
+
+@keyframes auto-scroll-rtl {
+  0% {
+    transform: translate3d(0%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-auto-scroll-ltr {
+  animation: auto-scroll-ltr 38s linear infinite;
+}
+
+.animate-auto-scroll-rtl {
+  animation: auto-scroll-rtl 38s linear infinite;
+}
+
+.animate-auto-scroll-fast-ltr {
+  animation: auto-scroll-ltr 22s linear infinite;
+}
+
+.animate-auto-scroll-fast-rtl {
+  animation: auto-scroll-rtl 22s linear infinite;
+}
+
+.pause-on-hover:hover {
+  animation-play-state: paused !important;
+}
+
+/* White technical CAD grid pattern */
+.bg-tech-blueprint-white {
+  background-color: #ffffff;
+  background-image: 
+    radial-gradient(circle at 50% 0%, rgba(2, 132, 199, 0.06) 0%, transparent 60%),
+    radial-gradient(circle at 100% 100%, rgba(14, 165, 233, 0.04) 0%, transparent 50%),
+    linear-gradient(to right, rgba(148, 163, 184, 0.12) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.12) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+}
+
+/* 3D Tactile Push-down State for Primary Buttons */
+.btn-tactile-3d {
+  transition: transform 0.12s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.12s cubic-bezier(0.34, 1.56, 0.64, 1);
+  box-shadow: 0 4px 0 0 #0284c7, 0 10px 20px -3px rgba(2, 132, 199, 0.4);
+}
+.btn-tactile-3d:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 0 #0284c7, 0 14px 25px -2px rgba(2, 132, 199, 0.45);
+}
+.btn-tactile-3d:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 0 #0284c7, 0 4px 10px rgba(2, 132, 199, 0.3);
+}
+
+.btn-tactile-emerald-3d {
+  transition: transform 0.12s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.12s cubic-bezier(0.34, 1.56, 0.64, 1);
+  box-shadow: 0 4px 0 0 #059669, 0 10px 20px -3px rgba(16, 185, 129, 0.35);
+}
+.btn-tactile-emerald-3d:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 0 #059669, 0 14px 25px -2px rgba(16, 185, 129, 0.4);
+}
+.btn-tactile-emerald-3d:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 0 #059669, 0 4px 10px rgba(16, 185, 129, 0.25);
+}
+
+/* Technical 3D isometric grid animation */
+@keyframes isometric-drift {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 60px 60px;
+  }
+}
+
+.bg-tech-blueprint {
+  background-image: 
+    radial-gradient(circle at 50% 0%, rgba(6, 182, 212, 0.08) 0%, transparent 65%),
+    radial-gradient(circle at 100% 100%, rgba(14, 165, 233, 0.05) 0%, transparent 50%),
+    linear-gradient(to right, rgba(56, 189, 248, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.035) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+}
+
+.bg-circuit-dots {
+  background-image: radial-gradient(rgba(56, 189, 248, 0.15) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Fluid, high-precision transition effects */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scaleUp {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes slideUpFade {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-scaleUp {
+  animation: scaleUp 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slideUp {
+  animation: slideUpFade 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Smooth interactive transitions */
+.transition-smooth {
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hover-lift {
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.hover-lift:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px -4px rgba(6, 182, 212, 0.15), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+}
+
