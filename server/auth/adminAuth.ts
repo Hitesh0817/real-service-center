@@ -1,9 +1,9 @@
 import crypto from "node:crypto";
 import type { NextFunction, Request, Response } from "express";
-import { connectToDatabase } from "../db/mongoose";
-import { AdminAccountModel } from "../models/AdminAccount";
-import { AdminSessionModel } from "../models/AdminSession";
-import { AuthRateLimitModel } from "../models/AuthRateLimit";
+import { connectToDatabase } from "../db/mongoose.js";
+import { AdminAccountModel } from "../models/AdminAccount.js";
+import { AdminSessionModel } from "../models/AdminSession.js";
+import { AuthRateLimitModel } from "../models/AuthRateLimit.js";
 
 const SESSION_TTL_MS = 8 * 60 * 60 * 1000; // 8 hours
 const RATE_LIMIT_WINDOW_MS = 15 * 60 * 1000; // 15 minutes
