@@ -56,7 +56,13 @@ Prerequisites
     Node.js (v18+ recommended)
     MongoDB Atlas database URI
     Gemini API Key
-    
+
+## 🌐 Live Website
+
+**Visit Real Service Center:** [https://www.realservicecenter.com/](https://www.realservicecenter.com/)
+
+Explore the live website to browse genuine TOTO spare parts, submit enquiries, read customer reviews, and interact with the AI Spare Parts Assistant.
+
 1. Clone the repository
    git clone [https://github.com/Hitesh0817/real-service-center.git](https://github.com/Hitesh0817/real-service-center.git)
 cd real-service-center
