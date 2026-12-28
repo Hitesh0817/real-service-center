@@ -1,4 +1,4 @@
-import { Product, ProductCategory, CatalogValidationReport } from '../types';
+import type { Product, ProductCategory, CatalogValidationReport } from '../types.js';
 import { RAW_CATALOG_DATA } from './rawCatalog.js';
 import { getProductPhotoUrl } from './productImages.js';
 
