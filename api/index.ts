@@ -1,5 +1,5 @@
 import type { IncomingMessage, ServerResponse } from "node:http";
-import app from "../server.ts";
+import app from "../server.js";
 
 /**
  * Vercel Serverless Function entry point for all `/api/*` routes.
