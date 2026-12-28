@@ -2,7 +2,7 @@ import express, { Request, Response } from "express";
 import path from "path";
 import dotenv from "dotenv";
 import { GoogleGenAI } from "@google/genai";
-import { TOTO_PRODUCTS, VALIDATION_REPORT } from "./src/data/products";
+import { TOTO_PRODUCTS, VALIDATION_REPORT } from "./src/data/products.js";
 import { EnquiryStatus } from "./src/types";
 import {
   connectToDatabase,
