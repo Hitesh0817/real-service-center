@@ -1,5 +1,5 @@
 import mongoose, { Schema, type Model } from "mongoose";
-import type { EnquiryStatus } from "../../src/types";
+import type { EnquiryStatus } from "../../src/types.js";
 
 export const ENQUIRY_STATUSES: EnquiryStatus[] = [
   "NEW",
