@@ -1,5 +1,5 @@
 import { Product, ProductCategory, CatalogValidationReport } from '../types';
-import { RAW_CATALOG_DATA } from './rawCatalog';
+import { RAW_CATALOG_DATA } from './rawCatalog.js';
 import { getProductPhotoUrl } from './productImages';
 
 // Slug sanitization for safe URL paths while preserving original code in memory
