@@ -3,16 +3,16 @@ import path from "path";
 import dotenv from "dotenv";
 import { GoogleGenAI } from "@google/genai";
 import { TOTO_PRODUCTS, VALIDATION_REPORT } from "./src/data/products.js";
-import { EnquiryStatus } from "./src/types";
+import type { EnquiryStatus } from "./src/types.js";
 import {
   connectToDatabase,
   disconnectFromDatabase,
   getDatabaseStatus,
   verifyDatabaseConnection,
-} from "./server/db/mongoose";
-import { EnquiryModel, ENQUIRY_STATUSES, type EnquiryItemDoc } from "./server/models/Enquiry";
-import { ReviewModel } from "./server/models/Review";
-import { getNextSequence } from "./server/models/Counter";
+} from "./server/db/mongoose.js";
+import { EnquiryModel, ENQUIRY_STATUSES, type EnquiryItemDoc } from "./server/models/Enquiry.js";
+import { ReviewModel } from "./server/models/Review.js";
+import { getNextSequence } from "./server/models/Counter.js";
 import {
   requireAdminAuth,
   handleAdminAuthStatus,
@@ -20,7 +20,7 @@ import {
   handleAdminLogin,
   handleAdminLogout,
   handleAdminMe,
-} from "./server/auth/adminAuth";
+} from "./server/auth/adminAuth.js";
 
 dotenv.config();
 
