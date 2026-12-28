@@ -271,3 +271,4 @@ export const ALL_CATEGORIES: ProductCategory[] = [
   'Other TOTO Spare Parts',
   'Details to be updated',
 ];
+
